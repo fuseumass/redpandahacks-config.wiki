@@ -1,4 +1,3 @@
-# Submodules
 ## What is a git submodule?
 A git submodule is a folder in a git repository that is itself a git repository. This is useful for example, if you have some highly re-usable library code that you're storing in a git repo. And you'd now like to use that library in a different project. Copying the files over would work, but it means that you'd lose out on any future changes made to the library unless you manually copied the files over again. Submodules aim to solve this problem.
 
